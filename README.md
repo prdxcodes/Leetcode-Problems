@@ -63,3 +63,23 @@ Every solution represents another step in my programming journey.
 **Language:** Java | **Platform:** LeetCode | **IDE:** VS Code
 
 *Keep coding. Keep learning. Keep improving.*
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0509-fibonacci-number/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0509-fibonacci-number/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0509-fibonacci-number/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0509-fibonacci-number/) | Easy |
+<!---LeetCode Topics End-->
