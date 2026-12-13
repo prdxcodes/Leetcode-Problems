@@ -88,6 +88,7 @@ Every solution represents another step in my programming journey.
 | [0054-spiral-matrix](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0054-spiral-matrix/) | Medium |
 | [0832-flipping-an-image](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0832-flipping-an-image/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [1572-matrix-diagonal-sum](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1732-find-the-highest-altitude/) | Easy |
 ## Matrix
@@ -95,6 +96,7 @@ Every solution represents another step in my programming journey.
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0054-spiral-matrix/) | Medium |
 | [0832-flipping-an-image](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0832-flipping-an-image/) | Easy |
+| [1572-matrix-diagonal-sum](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
