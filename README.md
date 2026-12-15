@@ -88,6 +88,7 @@ Every solution represents another step in my programming journey.
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0053-maximum-subarray](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0054-spiral-matrix/) | Medium |
 | [0066-plus-one](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0066-plus-one/) | Easy |
@@ -131,6 +132,7 @@ Every solution represents another step in my programming journey.
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0832-flipping-an-image](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0832-flipping-an-image/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
