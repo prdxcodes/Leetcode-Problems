@@ -74,6 +74,7 @@ Every solution represents another step in my programming journey.
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0053-maximum-subarray/) | Medium |
 | [0509-fibonacci-number](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0509-fibonacci-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -86,6 +87,7 @@ Every solution represents another step in my programming journey.
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0054-spiral-matrix/) | Medium |
 | [0832-flipping-an-image](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0867-transpose-matrix/) | Easy |
@@ -132,4 +134,8 @@ Every solution represents another step in my programming journey.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0832-flipping-an-image](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0832-flipping-an-image/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0053-maximum-subarray](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0053-maximum-subarray/) | Medium |
 <!---LeetCode Topics End-->
