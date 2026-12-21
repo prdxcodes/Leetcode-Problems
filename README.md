@@ -92,6 +92,7 @@ Every solution represents another step in my programming journey.
 | [0053-maximum-subarray](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0054-spiral-matrix/) | Medium |
 | [0066-plus-one](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0066-plus-one/) | Easy |
+| [0073-set-matrix-zeroes](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0832-flipping-an-image](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0867-transpose-matrix/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -103,6 +104,7 @@ Every solution represents another step in my programming journey.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0054-spiral-matrix/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0832-flipping-an-image](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0867-transpose-matrix/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1572-matrix-diagonal-sum/) | Easy |
@@ -116,6 +118,7 @@ Every solution represents another step in my programming journey.
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0073-set-matrix-zeroes](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
