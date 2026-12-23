@@ -76,6 +76,7 @@ Every solution represents another step in my programming journey.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0053-maximum-subarray/) | Medium |
+| [0055-jump-game](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0055-jump-game/) | Medium |
 | [0509-fibonacci-number](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0509-fibonacci-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -92,6 +93,7 @@ Every solution represents another step in my programming journey.
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0053-maximum-subarray](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0054-spiral-matrix/) | Medium |
+| [0055-jump-game](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0055-jump-game/) | Medium |
 | [0066-plus-one](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0066-plus-one/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0238-product-of-array-except-self/) | Medium |
@@ -152,4 +154,8 @@ Every solution represents another step in my programming journey.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0055-jump-game](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0055-jump-game/) | Medium |
 <!---LeetCode Topics End-->
