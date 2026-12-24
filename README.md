@@ -97,6 +97,7 @@ Every solution represents another step in my programming journey.
 | [0055-jump-game](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0055-jump-game/) | Medium |
 | [0066-plus-one](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0066-plus-one/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0075-sort-colors](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0075-sort-colors/) | Medium |
 | [0189-rotate-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0189-rotate-array/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0832-flipping-an-image](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0832-flipping-an-image/) | Easy |
@@ -129,6 +130,7 @@ Every solution represents another step in my programming journey.
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0075-sort-colors](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0075-sort-colors/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
@@ -143,6 +145,7 @@ Every solution represents another step in my programming journey.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0075-sort-colors](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0075-sort-colors/) | Medium |
 | [0189-rotate-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0189-rotate-array/) | Medium |
 | [0832-flipping-an-image](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0832-flipping-an-image/) | Easy |
 ## Bit Manipulation
@@ -161,4 +164,12 @@ Every solution represents another step in my programming journey.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0055-jump-game](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0055-jump-game/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
