@@ -100,6 +100,7 @@ Every solution represents another step in my programming journey.
 | [0075-sort-colors](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0075-sort-colors/) | Medium |
 | [0189-rotate-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0189-rotate-array/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0704-binary-search](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0704-binary-search/) | Easy |
 | [0832-flipping-an-image](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0867-transpose-matrix/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -160,6 +161,7 @@ Every solution represents another step in my programming journey.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0704-binary-search](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0704-binary-search/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
