@@ -92,6 +92,7 @@ Every solution represents another step in my programming journey.
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0035-search-insert-position](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0035-search-insert-position/) | Easy |
 | [0053-maximum-subarray](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0054-spiral-matrix/) | Medium |
 | [0055-jump-game](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0055-jump-game/) | Medium |
@@ -161,6 +162,7 @@ Every solution represents another step in my programming journey.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0035-search-insert-position](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0035-search-insert-position/) | Easy |
 | [0704-binary-search](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0704-binary-search/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
