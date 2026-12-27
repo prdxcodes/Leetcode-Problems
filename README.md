@@ -167,6 +167,7 @@ Every solution represents another step in my programming journey.
 | [0035-search-insert-position](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0035-search-insert-position/) | Easy |
 | [0069-sqrtx](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0069-sqrtx/) | Easy |
 | [0367-valid-perfect-square](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0367-valid-perfect-square/) | Easy |
+| [0374-guess-number-higher-or-lower](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0704-binary-search](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0704-binary-search/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -184,4 +185,8 @@ Every solution represents another step in my programming journey.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0069-sqrtx/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 <!---LeetCode Topics End-->
