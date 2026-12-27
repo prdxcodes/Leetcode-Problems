@@ -101,6 +101,7 @@ Every solution represents another step in my programming journey.
 | [0066-plus-one](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0066-plus-one/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0075-sort-colors](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0075-sort-colors/) | Medium |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0189-rotate-array/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0704-binary-search](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0704-binary-search/) | Easy |
@@ -150,6 +151,7 @@ Every solution represents another step in my programming journey.
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0075-sort-colors](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0075-sort-colors/) | Medium |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0189-rotate-array/) | Medium |
 | [0832-flipping-an-image](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0832-flipping-an-image/) | Easy |
 ## Bit Manipulation
@@ -166,6 +168,7 @@ Every solution represents another step in my programming journey.
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0035-search-insert-position/) | Easy |
 | [0069-sqrtx](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0069-sqrtx/) | Easy |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0278-first-bad-version](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0278-first-bad-version/) | Easy |
 | [0367-valid-perfect-square](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0367-valid-perfect-square/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0374-guess-number-higher-or-lower/) | Easy |
