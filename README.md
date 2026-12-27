@@ -166,6 +166,7 @@ Every solution represents another step in my programming journey.
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0035-search-insert-position/) | Easy |
 | [0069-sqrtx](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0069-sqrtx/) | Easy |
+| [0278-first-bad-version](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0278-first-bad-version/) | Easy |
 | [0367-valid-perfect-square](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0367-valid-perfect-square/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0704-binary-search](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0704-binary-search/) | Easy |
@@ -188,5 +189,6 @@ Every solution represents another step in my programming journey.
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0278-first-bad-version/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 <!---LeetCode Topics End-->
