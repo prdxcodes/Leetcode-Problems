@@ -73,6 +73,7 @@ Every solution represents another step in my programming journey.
 | [0069-sqrtx](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0069-sqrtx/) | Easy |
 | [0189-rotate-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0189-rotate-array/) | Medium |
 | [0367-valid-perfect-square](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0367-valid-perfect-square/) | Easy |
+| [0441-arranging-coins](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0441-arranging-coins/) | Easy |
 | [0509-fibonacci-number](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0509-fibonacci-number/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 ## Dynamic Programming
@@ -173,6 +174,7 @@ Every solution represents another step in my programming journey.
 | [0278-first-bad-version](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0278-first-bad-version/) | Easy |
 | [0367-valid-perfect-square](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0367-valid-perfect-square/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0374-guess-number-higher-or-lower/) | Easy |
+| [0441-arranging-coins](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0441-arranging-coins/) | Easy |
 | [0704-binary-search](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 ## Greedy
