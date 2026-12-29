@@ -111,6 +111,7 @@ Every solution represents another step in my programming journey.
 | [0852-peak-index-in-a-mountain-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0867-transpose-matrix](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0867-transpose-matrix/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1539-kth-missing-positive-number](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1572-matrix-diagonal-sum/) | Easy |
@@ -123,6 +124,7 @@ Every solution represents another step in my programming journey.
 | [0073-set-matrix-zeroes](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0832-flipping-an-image](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0867-transpose-matrix/) | Easy |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Simulation
@@ -180,6 +182,7 @@ Every solution represents another step in my programming journey.
 | [0704-binary-search](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1539-kth-missing-positive-number](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1539-kth-missing-positive-number/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
