@@ -105,6 +105,7 @@ Every solution represents another step in my programming journey.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0189-rotate-array/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0349-intersection-of-two-arrays](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0704-binary-search](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0832-flipping-an-image](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0832-flipping-an-image/) | Easy |
@@ -137,11 +138,13 @@ Every solution represents another step in my programming journey.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0073-set-matrix-zeroes](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0349-intersection-of-two-arrays](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0075-sort-colors/) | Medium |
+| [0349-intersection-of-two-arrays](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/prdxcodes/Leetcode-Problems/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
@@ -159,6 +162,7 @@ Every solution represents another step in my programming journey.
 | [0075-sort-colors](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0075-sort-colors/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0189-rotate-array/) | Medium |
+| [0349-intersection-of-two-arrays](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0832-flipping-an-image](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0832-flipping-an-image/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -176,6 +180,7 @@ Every solution represents another step in my programming journey.
 | [0069-sqrtx](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0069-sqrtx/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0278-first-bad-version](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0278-first-bad-version/) | Easy |
+| [0349-intersection-of-two-arrays](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0367-valid-perfect-square](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0367-valid-perfect-square/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0441-arranging-coins](https://github.com/prdxcodes/Leetcode-Problems/tree/main/0441-arranging-coins/) | Easy |
